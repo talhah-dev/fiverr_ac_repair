@@ -1,62 +1,72 @@
-WEBSITE REPORT
-==============
+# Site Report — HVAC Static Website
 
-Project Type:
-Static Appliance Parts Website
+## 1) Overview
+This is a static multi-page HVAC website built with CDN-based Tailwind CSS and lightweight JavaScript. The UI is designed around the primary color #01395E and secondary color #008DEB, with modern layouts and smooth animations (AOS/Lenis) where appropriate.
 
-Technology Stack:
-- HTML5
+## 2) Pages Included
+- Home: index.html
+- About: about.html
+- Services: services.html
+- AC Repair: ac-repair.html
+- AC Installation: ac-installation.html
+- AC Replacement: ac-replacement.html
+- AC Tune-Ups: ac-tune-ups.html
+- Emergency AC Repair: emergency-ac-repair.html
+- FAQ: faq.html
+- Contact Us: contact-us.html
+
+## 3) Tech Stack
 - Tailwind CSS (CDN)
-- Font Awesome Icons
-- AOS (Animations)
-- Lenis (Smooth Scrolling)
-- Vanilla JavaScript
+- Font Awesome (CDN) for icons
+- AOS (CDN) for scroll animations
+- Lenis (CDN) for smooth scrolling (optional)
+- Swiper (CDN) for hero slider (Home)
 
-Pages Included:
-- Home
-- About Us
-- Washer Parts
-- Dryer Parts
-- Refrigerator Parts
-- Stove Parts
-- Oven Parts
-- Dishwasher Parts
-- Contact Us
+## 4) SEO & Indexing
+Recommended:
+- Unique <title> per page (service-specific)
+- Meta description per page (120–160 chars)
+- Canonical URL per page
+- Open Graph + Twitter card meta (optional but recommended)
+- Sitemap: sitemap.xml at site root
+- Robots: robots.txt at site root
 
-Design Approach:
-- One global background per page
-- No section-based background splitting
-- Modern UI with glassmorphism cards
-- Fully responsive (mobile, tablet, desktop)
-- Clean typography using Poppins font
-- Consistent color theme across all pages
+Sitemap includes all main pages and should be updated if new pages are added or URLs change.
 
-SEO Implementation:
-- Semantic HTML structure
-- Proper H1, H2 hierarchy
-- Sitemap.xml created
-- Keyword-focused content per page
-- Internal linking between related pages
-- Optimized page titles and meta descriptions (recommended)
+## 5) Performance
+Current approach uses CDN libraries. To improve performance further:
+- Compress and self-host critical assets on production
+- Use optimized images (WebP/AVIF), with width-based sizing
+- Prefer lazy-loading for below-the-fold images
+- Reduce animation usage on very long pages if needed
 
-Performance Considerations:
-- CDN-based Tailwind for fast loading
-- Minimal JavaScript
-- No heavy images by default
-- Clean DOM structure
+## 6) Accessibility
+Recommended checks:
+- All inputs have labels
+- Buttons and links have accessible text
+- Color contrast is readable (especially on overlays)
+- Visible focus states on interactive elements
+- Avoid using only color to convey meaning
 
-User Experience:
-- Clear navigation
-- Strong hero sections
-- Informational problem-solution sections
-- Brand trust sections
-- Compatibility sections for SEO & trust
+## 7) Forms
+Forms currently run client-side (JS success message). For production:
+- Connect to Formspree / Netlify Forms / custom backend endpoint
+- Add validation and spam protection (honeypot or reCAPTCHA if required)
+- Ensure privacy policy link is available on Contact page if collecting phone/email
 
-Scalability:
-- Easy to add new appliance pages
-- Same layout reused for consistency
-- Can be converted to React / Next.js easily
+## 8) Deployment
+Easy options:
+- Netlify: drag-and-drop / GitHub deploy
+- Vercel: Git deploy
+- GitHub Pages: static hosting (ensure paths match)
 
-Status:
-Project structure and pages completed.
-Ready for deployment.
+After deployment:
+- Update sitemap.xml and robots.txt domain
+- Verify indexing in Google Search Console
+- Test mobile UX, forms, and page speed
+
+## 9) Future Improvements
+- Add structured data (LocalBusiness + Service schema)
+- Add location/areas served section with internal anchors
+- Add reviews section with real review integration or curated testimonials
+- Add analytics (GA4 / Plausible) if needed

@@ -1,78 +1,98 @@
-# Appliance Parts Website
+# HVAC Static Website (Tailwind + AOS + Swiper)
 
-A modern, fully responsive static website for appliance replacement parts,
-built using **HTML**, **Tailwind CSS**, and **Vanilla JavaScript**.
-
----
-
-## 🚀 Features
-
-- Clean and professional UI
-- Single-background layout per page (no visual breaks)
-- Responsive navigation with smooth animations
-- SEO-friendly structure
-- Modular page design for easy scaling
-- Optimized content for appliance-related keywords
-
----
-
-## 📄 Pages Included
-
-- Home
-- About Us
-- Washer Parts
-- Dryer Parts
-- Refrigerator Parts
-- Stove Parts
-- Oven Parts
-- Dishwasher Parts
-- Contact Us
-
----
-
-## 🛠 Tech Stack
-
-- HTML5
+## Project Overview
+A fully responsive static HTML website for an HVAC business, designed with:
+- Primary color: #01395E
+- Secondary color: #008DEB
 - Tailwind CSS (CDN)
-- Font Awesome Icons
-- AOS (Animate On Scroll)
-- Lenis (Smooth Scroll)
-- JavaScript (Vanilla)
+- Font Awesome (CDN)
+- AOS animations (CDN)
+- Lenis smooth scrolling (optional)
+- Swiper slider for the Home hero
 
----
+## Pages
+- index.html (Home)
+- about.html
+- services.html
+- ac-repair.html
+- ac-installation.html
+- ac-replacement.html
+- ac-tune-ups.html
+- emergency-ac-repair.html
+- faq.html
+- contact-us.html
 
+## File Structure (Suggested)
+.
+├── index.html
+├── about.html
+├── services.html
+├── ac-repair.html
+├── ac-installation.html
+├── ac-replacement.html
+├── ac-tune-ups.html
+├── emergency-ac-repair.html
+├── faq.html
+├── contact-us.html
+├── sitemap.xml
+├── robots.txt
+└── site-report.md
 
----
+## Libraries (CDN)
+In your <head>:
+- Tailwind: https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4
+- Font Awesome: https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css
+- AOS CSS: https://unpkg.com/aos@2.3.4/dist/aos.css
+- Lenis CSS: https://unpkg.com/lenis@1.3.1/dist/lenis.css
+- Swiper CSS: https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css
 
-## 📈 SEO Notes
+Before </body>:
+- Swiper JS: https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js
+- AOS JS: https://unpkg.com/aos@2.3.4/dist/aos.js
+- Lenis JS: https://unpkg.com/lenis@1.3.1/dist/lenis.min.js
 
-- Sitemap included for search engines
-- Clean heading hierarchy
-- Keyword-rich content per appliance page
-- Internal linking between parts pages
+## Local Development
+Option 1: VS Code Live Server
+- Install “Live Server”
+- Right-click index.html → Open with Live Server
 
----
+Option 2: Python HTTP server
+- python -m http.server 5500
+Then open:
+- http://localhost:5500
 
-## ✅ Deployment
+## Forms
+Current form behavior:
+- Client-side submit handler shows a success message and resets the form.
 
-This website can be deployed on:
-- Netlify
-- Vercel
-- GitHub Pages
-- Any shared hosting
+Production options:
+- Netlify Forms (best if deploying on Netlify)
+- Formspree (simple endpoint)
+- Custom backend endpoint (PHP/Node)
 
-Just upload the files to the root directory.
+## SEO Files
+- sitemap.xml: lists all pages for search engines
+- robots.txt: points crawlers to sitemap.xml
 
----
+After deployment:
+1) Replace https://example.com with your real domain in sitemap.xml and robots.txt
+2) Submit sitemap.xml in Google Search Console
 
-## 📞 Support
+## Deployment
+Netlify (recommended):
+- Drag & drop folder OR connect GitHub repository
+- Ensure sitemap.xml and robots.txt are in the root
 
-For customization, additional pages, or framework conversion
-(React / Next.js), this structure is ready to scale.
+Vercel:
+- Import project from GitHub (static hosting works)
 
----
+GitHub Pages:
+- Push repo → Settings → Pages → Deploy from branch
+- Ensure paths are correct for / (root)
 
-**Status:** ✅ Completed  
-**Ready for Production**
-
-
+## Notes
+- Keep page filenames consistent with navigation links.
+- If you rename any page, update:
+  - navbar links
+  - sitemap.xml
+  - internal buttons/CTAs
